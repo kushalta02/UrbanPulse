@@ -1,6 +1,7 @@
 from app.database.base import Base
 from app.database.session import engine
 from app.models import Incident
+from app.models.users import User
 
 
 def create_tables():
@@ -10,4 +11,3 @@ def create_tables():
 
 if __name__ == "__main__":
     create_tables()
-    
